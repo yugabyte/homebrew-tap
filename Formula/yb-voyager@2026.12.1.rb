@@ -1,14 +1,14 @@
-class YbVoyagerAT0rc12026121 < Formula
+class YbVoyagerAT2026121 < Formula
     desc "YugabyteDB's migration tool"
     homepage "https://github.com/yugabyte/yb-voyager/"
-    url "https://software.yugabyte.com/yugabyte/yb-voyager/archive/refs/tags/yb-voyager/brew/v0rc1.2026.12.1.tar.gz"
-    sha256 "ca781bc2cbc0e0810fbae446d60d105f3468fbe638288b249df1e1f56c8b1a3e"
-    version "0rc1.2026.12.1"
+    url "https://software.yugabyte.com/yugabyte/yb-voyager/archive/refs/tags/yb-voyager/brew/v2026.12.1.tar.gz"
+    sha256 "5cc6c3551cd32a446c892089888fbbb6e207b9ae0111f376c06cb0d8d0f7e88e"
+    version "2026.12.1"
     license "Apache-2.0"
     depends_on "go@1.26" => :build
     depends_on "postgresql@18"
     depends_on "sqlite"
-    depends_on "yugabyte/tap/debezium@0rc1.2.5.2-2026.12.1"
+    depends_on "yugabyte/tap/debezium@2.5.2-2026.12.1"
     
     def install
         ENV.deparallelize
