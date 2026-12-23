@@ -1,21 +1,21 @@
 class Ybm < Formula
   desc "YugabyteDB Managed CLI"
   homepage "https://github.com/yugabyte/ybm-cli"
-  version "0.1.36"
+  version "0.1.37"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.36/ybm_0.1.36_darwin_amd64.zip"
-      sha256 "4bed6bf5ba33a028885968279416cddb1785fd852df1a4ebb6d4d30f60f64dea"
+      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.37/ybm_0.1.37_darwin_amd64.zip"
+      sha256 "1cef4e69818beb9545a31c90ebdc54e96445f1e6029a1c6c114c2417c0555a8c"
 
       def install
         bin.install "ybm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.36/ybm_0.1.36_darwin_arm64.zip"
-      sha256 "ebb19d66cba2cc026ae26b164fd70eab58f7209b09669ef7a8b73a458d0f6647"
+      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.37/ybm_0.1.37_darwin_arm64.zip"
+      sha256 "498a88792d2fb353e7ee86fc0d5e93d710cef268d1c2525e0b87381c3294e0c5"
 
       def install
         bin.install "ybm"
@@ -25,16 +25,16 @@ class Ybm < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.36/ybm_0.1.36_linux_amd64.zip"
-      sha256 "3f0763f370f08378dec30ee86a676262f2c95d311ecb55a7e9b1760426b974a2"
+      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.37/ybm_0.1.37_linux_amd64.zip"
+      sha256 "27776e0998f96167c927eb8994d2c0c2063b47f8a28b2956540229267e188744"
 
       def install
         bin.install "ybm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.36/ybm_0.1.36_linux_arm64.zip"
-      sha256 "280c686b419104aedba803bf14208ae6b55e9b58b504ebd2c874c3d71a2b29c1"
+      url "https://github.com/yugabyte/ybm-cli/releases/download/v0.1.37/ybm_0.1.37_linux_arm64.zip"
+      sha256 "83f04e892040d2767f86091136de205aba316ec30e2dc7bec4797647049b2e4f"
 
       def install
         bin.install "ybm"
